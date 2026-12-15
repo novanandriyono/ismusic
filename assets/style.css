@@ -44,6 +44,21 @@ h1 em{color:var(--teal)}
 .store span{display:flex;flex-direction:column;line-height:1.15;text-align:left}
 .store small{font-size:.62rem;letter-spacing:.1em;opacity:.8}
 .store b{font-size:1.15rem;font-weight:600}
+
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.store--disabled {
+  opacity: 0.52;
+  filter: grayscale(85%);
+  cursor: not-allowed;
+  user-select: none;
+  pointer-events: none;
+}
 .wave{display:block;width:100%;height:46px;margin-bottom:26px}
 .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;padding-bottom:84px}
 .f{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 8px 24px rgba(27,58,107,.05)}
